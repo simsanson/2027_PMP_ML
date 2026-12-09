@@ -64,10 +64,39 @@ Developed on Windows with Python 3 on a multi-core CPU and one NVIDIA GPU (used 
 
 ## Data
 
-Put the raw benchmark files under `data/raw/` (see `Python/paths.py` for the expected names) or set `PMP_DATA` to
-another folder. The instances are public: OR-Library (Beasley), TSPLIB95, the Waterloo National TSP collection and the
-Kochetov–Ivanenko Gap sets (Sobolev Institute "Discrete Location Problems" benchmark library). Generated instances,
-checkpoints and results are not stored in the repository.
+**Instances.** `data/instances.zip` holds every instance used in the paper. Unzip it in `data/` (or set `PMP_DATA` to
+the folder that contains the unzipped sub-folders):
+
+```
+data/raw/pmed/            OR-Library pmed_01..40.txt and pmedopt.txt (Beasley)
+data/raw/TSPLIB95_raw/    TSPLIB95 instances
+data/raw/WorldTSP_raw/    Waterloo National TSP instances
+data/raw/GapPM_raw/       Kochetov-Ivanenko Gap A/B/C (Sobolev Institute, Discrete Location Problems library)
+data/converted/           the 212 benchmark instances in the common .pmp.gz format, index.csv, index_runs.csv
+data/gap_train/           1,050 generated Gap instances (training/validation of the B&C modules)
+data/gap_rl/              3,900 generated Gap instances (Gap-adapted GAT-RL, Section 5)
+```
+
+The benchmark instances are public; please also cite their original sources. The generated instances can be
+re-created with `00_instances/01_gen_gap.py`.
+
+**Results.** The CSV files behind the tables and figures of the paper are stored in the `results/` sub-folder of the
+step that produced them:
+
+| paper | files |
+|---|---|
+| Table 1 | `data/converted/index_runs.csv` |
+| Tables 3–4 (DRL vs exact) | `02_.../benchmark_Wang_SA.csv`, `03_.../benchmark_AIAM.csv`, `10_.../heur_solutions.csv`, `01_.../main/summary.csv`, `09_evaluation/results/drl_gurobi/`, `drl/` |
+| Section 3.1 (re-implementation checks) | `02_.../eval_*.csv`, `stageA_summary*.csv`, `ablation_literal.csv`, `quick_compare.csv`; `03_.../paper_eval*.csv` |
+| Table 5 (stage 0) | `05_li2023_separators/results/`, `06_zhang2026_cut_selection/results/`, `07_khalil2022_mip_gnn/results/`, `08_labassi2022_node_comparison/results/`, `04_.../depth_log.csv` |
+| Table 6 (stage 1) | `01_.../main/summary.csv`, `09_evaluation/results/gap_seeds/`, `oracle_gap/` |
+| Tables 7–9, Fig. 2 (factorial) | `01_.../hdml/summary.csv`, `01_.../hdml_rl/summary.csv`, `10_.../heur_solutions.csv`, `11_.../mlheur_solutions.csv`, `11_.../gat_gap_solutions.csv` |
+| Table 10 (LNS) | `10_primal_heuristics_lns/results/lns_summary.csv` |
+| references, tuning | `01_.../opt_solutions.csv`, `radius_benders.csv`, `tune/`; `09_evaluation/results/ref.csv` |
+
+`summary.csv` files hold one row per run (instance, configuration, seed) with time, nodes and status. Incumbent
+trajectories are not included; the time to target derived from them is stored in `09_evaluation/results/drl_gurobi/`
+and `drl/` (`drl_per_run.csv`). Trained models (checkpoints) are not published.
 
 ## Measurement protocol (summary)
 

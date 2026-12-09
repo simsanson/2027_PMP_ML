@@ -1,0 +1,3 @@
+tag,n,p,train_min,val_best,greedy_gap,sample_gap
+A_n100_p15_LIT,100,15,52.8,9.9657,30.22,11.92
+B_n100_p33_LIT,100,33,72.1,6.2551,,

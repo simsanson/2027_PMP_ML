@@ -1,0 +1,3 @@
+variant,train_min,val_greedy_ep10,val_greedy_ep25,val_best,random_gap,greedy_gap,sample_gap
+literal,6.3,20.675,16.492,13.272,55.55,73.76,20.45
+state_aware,6.3,19.06,15.962,13.452,55.55,74.92,20.0

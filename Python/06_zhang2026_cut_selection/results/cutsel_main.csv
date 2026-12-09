@@ -1,0 +1,651 @@
+config,inst,cls,status,time,nodes,obj,dual,root_lp,sel_calls,cands,selected,error
+root_nocuts,genc_200000,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200001,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200002,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200003,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200004,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200005,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200007,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200006,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200008,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nocuts,genc_200009,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200000,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200001,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200002,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200003,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200004,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200005,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200006,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200007,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200008,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_rand20,genc_200009,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200000,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200001,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200002,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200003,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200004,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200005,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200006,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200007,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200008,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_nv20,genc_200009,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200000,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200001,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200002,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200003,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200004,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200005,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200006,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200007,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200008,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff10,genc_200009,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200000,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200001,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200002,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200003,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200004,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200005,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200006,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200007,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200008,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff20,genc_200009,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200000,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200001,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200002,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200003,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200004,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200005,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200006,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200007,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200008,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff50,genc_200009,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200000,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200001,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200002,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200003,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200004,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200005,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200006,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200007,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200008,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_eff100,genc_200009,C,error,,,,,,0,0,0,"^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\2023Wang\Python\5_Zhang(2026)\cutsel_baselines.py"", line 59, in make_cutsel
+    from pyscipopt import Cutsel, SCIP_RESULT
+ImportError: cannot import name 'Cutsel' from 'pyscipopt' (C:\Users\simsa\anaconda3\envs\scip_env\Lib\site-packages\pyscipopt\__init__.py)
+"
+root_default,genc_200002,C,gaplimit,91.70267530006822,10921,136.0,135.15901044659927,,0,0,0,
+root_nocuts,genc_200002,C,gaplimit,103.72865529998671,11809,136.0,135.5783676703645,,1,56,0,
+root_default,genc_200009,C,gaplimit,144.40859500004444,18928,142.0,141.3080870668556,,0,0,0,
+root_default,genc_200006,C,optimal,163.60969700000715,21115,130.0,130.0,,0,0,0,
+root_nocuts,genc_200001,C,gaplimit,320.17446779995225,48901,146.0,145.6873843300642,,1,55,0,
+root_default,genc_200001,C,gaplimit,330.9987025000155,50061,146.0,145.10791730288065,,0,0,0,
+root_default,genc_200005,C,optimal,360.68740260007326,50603,142.0,142.0,,0,0,0,
+root_nocuts,genc_200005,C,gaplimit,377.63515880005434,58347,142.0,141.7029351707479,,1,58,0,
+root_nocuts,genc_200006,C,optimal,233.4209388999734,33056,130.0,130.0,,1,54,0,
+root_default,genc_200000,C,optimal,575.203652300057,96189,152.0,152.0,,0,0,0,
+root_nocuts,genc_200000,C,gaplimit,616.8092252999777,102251,152.0,151.04165218141696,,1,53,0,
+root_rand20,genc_200002,C,optimal,93.78508599998895,11809,136.0,136.0,,1,56,11,
+root_nocuts,genc_200009,C,gaplimit,175.2451088000089,23327,142.0,141.99778419172057,,1,49,0,
+root_default,genc_200008,C,gaplimit,749.5364461999852,120570,147.0,146.24751026873275,,0,0,0,
+root_default,genc_200007,C,gaplimit,760.4906535000773,128755,146.0,145.14130773619127,,0,0,0,
+root_default,genc_200003,C,gaplimit,812.0990517999744,135116,157.99999999999997,157.11955422111063,,0,0,0,
+root_default,genc_200004,C,timelimit,899.1074845000403,144181,146.0,136.95033697572464,,0,0,0,
+root_rand20,genc_200006,C,gaplimit,153.56803530000616,19491,130.0,129.5288206984853,,1,54,11,
+root_rand20,genc_200001,C,gaplimit,343.5059204000281,50452,146.0,145.13548885542852,,1,55,11,
+root_nocuts,genc_200003,C,optimal,835.4259503000649,139719,158.0,158.0,,1,50,0,
+root_nocuts,genc_200004,C,gaplimit,864.0129374999087,149591,146.0,145.29719514024296,,1,55,0,
+root_nocuts,genc_200008,C,gaplimit,656.3387327999808,106799,147.0,146.68679353269422,,1,61,0,
+root_rand20,genc_200009,C,optimal,143.92763570009265,16653,142.0,142.0,,1,49,10,
+root_nv20,genc_200002,C,gaplimit,94.65664059994742,11435,135.99999999999994,135.9383304180096,,1,56,11,
+root_rand20,genc_200005,C,gaplimit,411.7999235999305,55491,142.0,141.15469002278107,,1,58,12,
+root_rand20,genc_200000,C,gaplimit,647.0870941999601,103901,152.0,151.47691345672828,,1,53,11,
+root_nocuts,genc_200007,C,timelimit,899.4600359000033,147726,146.0,138.74011986847225,,1,54,0,
+root_nv20,genc_200006,C,gaplimit,165.6158495999407,19813,130.0,129.1239635450736,,1,54,11,
+root_nv20,genc_200001,C,gaplimit,426.79407439997885,57227,146.0,145.95633274642248,,1,55,11,
+root_nv20,genc_200009,C,gaplimit,169.96772299997974,20749,142.0,141.38275615697404,,1,49,10,
+root_nv20,genc_200005,C,gaplimit,423.62707509996835,55911,142.0,141.07884962641856,,1,58,12,
+root_rand20,genc_200008,C,optimal,693.8153598000063,100660,147.0,147.0,,1,61,12,
+root_rand20,genc_200003,C,timelimit,899.1566887000808,144492,158.0,148.9313886747173,,1,50,10,
+root_nv20,genc_200000,C,gaplimit,694.2132494999096,108044,152.0,151.2569539801483,,1,53,11,
+root_eff10,genc_200002,C,gaplimit,88.26645719993394,9928,136.0,135.2249537350197,,1,56,6,
+root_rand20,genc_200004,C,timelimit,899.6024693999207,141636,146.0,138.94700967458223,,1,55,11,
+root_rand20,genc_200007,C,gaplimit,889.6703766999999,143803,146.0,145.73200289072997,,1,54,11,
+root_eff10,genc_200006,C,gaplimit,180.3650057000341,22240,130.0,129.83880160041195,,1,54,5,
+root_nv20,genc_200003,C,gaplimit,835.7402240999509,136101,158.0,157.16231613071895,,1,50,10,
+root_nv20,genc_200008,C,gaplimit,648.6542052000295,94601,147.0,146.09699788187362,,1,61,12,
+root_eff10,genc_200001,C,gaplimit,392.0874394000275,54276,146.0,145.4950452581449,,1,55,6,
+root_eff10,genc_200009,C,gaplimit,138.64696340006776,17497,142.0,141.54711686893927,,1,49,5,
+root_nv20,genc_200004,C,optimal,890.0916865000036,145304,146.0,146.0,,1,55,11,
+root_eff20,genc_200002,C,gaplimit,101.46196480002254,11832,136.0,135.79558068851824,,1,56,11,
+root_eff10,genc_200005,C,gaplimit,479.27349769999273,68009,142.0,141.36431604131917,,1,58,6,
+root_nv20,genc_200007,C,timelimit,899.3477949000662,141489,146.0,140.03547937193503,,1,54,11,
+root_eff10,genc_200000,C,gaplimit,766.8072805999545,130056,152.0,151.27298100788232,,1,53,5,
+root_eff20,genc_200006,C,optimal,173.19715640007053,22090,130.0,130.0,,1,54,11,
+root_eff10,genc_200008,C,optimal,594.9100816000719,88643,147.0,147.0,,1,61,6,
+root_eff10,genc_200003,C,gaplimit,727.4252087000059,116446,158.0,157.2815423632118,,1,50,5,
+root_eff20,genc_200001,C,gaplimit,442.2334320000373,63271,146.0,145.37952492864807,,1,55,11,
+root_eff20,genc_200005,C,gaplimit,426.7745580000337,59094,142.0,141.17524011051168,,1,58,12,
+root_eff50,genc_200002,C,gaplimit,99.20733669993933,11451,136.0,135.28555219351546,,1,56,28,
+root_eff20,genc_200009,C,gaplimit,165.35502859996632,20790,141.99999999999997,141.31055444546902,,1,49,10,
+root_eff10,genc_200004,C,timelimit,899.3292016000487,141591,146.0,139.0251788578628,,1,55,6,
+root_eff10,genc_200007,C,timelimit,899.3065304999473,142231,146.0,137.08012088679854,,1,54,5,
+root_eff20,genc_200000,C,optimal,703.8983447999926,112874,152.0,152.0,,1,53,11,
+root_eff50,genc_200006,C,optimal,199.95504750008695,25625,130.0,130.0,,1,54,27,
+root_eff50,genc_200001,C,optimal,402.31780760001857,55241,146.0,146.0,,1,55,28,
+root_eff50,genc_200005,C,gaplimit,313.8270369999809,44853,142.0,141.074866521595,,1,58,29,
+root_eff20,genc_200008,C,gaplimit,622.304021500051,90686,147.0,146.00831281269308,,1,61,12,
+root_eff20,genc_200003,C,optimal,840.852022600011,135616,158.0,158.0,,1,50,10,
+root_eff20,genc_200004,C,timelimit,899.3135149999289,139524,146.0,136.35350335012726,,1,55,11,
+root_eff100,genc_200002,C,gaplimit,91.90904900000896,11031,136.0,135.00554539556455,,1,56,56,
+root_eff50,genc_200009,C,gaplimit,158.78193599998485,18653,142.0,141.05169135529516,,1,49,24,
+root_eff20,genc_200007,C,gaplimit,841.0609774000477,138240,146.0,145.3992938438172,,1,54,11,
+root_eff50,genc_200000,C,gaplimit,661.4879865000257,104132,152.0,151.6165790236429,,1,53,26,
+root_eff100,genc_200006,C,gaplimit,172.1450611000182,21359,130.0,129.59885821970957,,1,54,54,
+root_eff100,genc_200001,C,gaplimit,411.68258969997987,59241,146.0,145.47075695223845,,1,55,55,
+root_eff100,genc_200009,C,gaplimit,155.45653670001775,17971,142.0,141.36092715231788,,1,49,49,
+root_eff50,genc_200008,C,gaplimit,683.5677864999743,102992,147.0,146.38432186799764,,1,61,30,
+root_eff50,genc_200003,C,optimal,839.1907087999862,132779,158.0,158.0,,1,50,25,
+root_eff50,genc_200004,C,timelimit,899.2054185000015,138400,146.0,135.79186080694922,,1,55,28,
+root_eff100,genc_200005,C,gaplimit,474.7130594999762,68208,142.0,141.81012221092416,,1,58,58,
+root_eff50,genc_200007,C,gaplimit,818.0964880000101,133165,146.0,145.019935994696,,1,54,27,
+root_eff100,genc_200000,C,gaplimit,647.0206892999122,98974,152.0,151.32634879247237,,1,53,53,
+full_default,genc_200002,C,optimal,251.35554369993042,14540,136.0,136.0,,0,0,0,
+root_eff100,genc_200003,C,timelimit,899.771788300015,137030,158.0,151.59644148498816,,1,50,50,
+root_eff100,genc_200004,C,timelimit,899.300588699989,142154,146.0,137.4508497899623,,1,55,55,
+full_default,genc_200001,C,optimal,556.5083092000568,47841,146.0,146.0,,0,0,0,
+root_eff100,genc_200008,C,optimal,840.3017664999934,125071,147.0,147.0,,1,61,61,
+full_default,genc_200006,C,gaplimit,472.3671267000027,34601,130.0,129.38165751134466,,0,0,0,
+root_eff100,genc_200007,C,timelimit,899.5562505000271,144580,146.0,133.46853386859604,,1,54,54,
+full_sep001,genc_200002,C,optimal,116.5319187999703,14595,136.0,136.0,,0,0,0,
+full_default,genc_200009,C,gaplimit,358.43847729999106,27401,142.0,141.01035077951002,,0,0,0,
+full_default,genc_200000,C,timelimit,899.4595384000568,94477,152.0,144.95277190242842,,0,0,0,
+full_sep001,genc_200001,C,gaplimit,381.3653541000094,58047,146.0,145.06931846812796,,0,0,0,
+full_default,genc_200005,C,gaplimit,823.2432308999123,83141,142.0,141.05545769300855,,0,0,0,
+full_default,genc_200003,C,timelimit,899.0818878000136,84829,158.0,145.51332898830532,,0,0,0,
+root_default,gena_0,A,gaplimit,40.03467159997672,4216,163.0,162.250293793586,,0,0,0,
+full_default,genc_200004,C,timelimit,899.2858562000329,83451,146.0,131.25750296374866,,0,0,0,
+root_default,gena_2,A,gaplimit,12.837407600018196,787,142.0,141.34075762890214,,0,0,0,
+full_sep001,genc_200006,C,gaplimit,213.81160440004896,29384,130.0,129.33254736357804,,0,0,0,
+full_sep001,genc_200005,C,gaplimit,340.5101222998928,48451,142.0,141.09175210942175,,0,0,0,
+root_default,gena_5,A,gaplimit,4.450801600003615,47,131.0,130.2800391221847,,0,0,0,
+root_default,gena_3,A,optimal,29.020809099893086,2548,154.0,154.0,,0,0,0,
+root_default,gena_7,A,optimal,4.05338880000636,27,142.0,142.0,,0,0,0,
+full_default,genc_200007,C,timelimit,899.0593996000243,86125,146.0,133.72363076496416,,0,0,0,
+root_default,gena_6,A,optimal,8.421084400033578,345,148.0,148.0,,0,0,0,
+root_default,genb_100000,B,optimal,8.495335399988107,438,108.0,108.0,,0,0,0,
+root_default,gena_1,A,gaplimit,82.41075590008404,8873,167.0,166.79380974055536,,0,0,0,
+root_default,gena_8,A,optimal,24.003548500011675,2125,139.0,139.0,,0,0,0,
+root_default,genb_100002,B,gaplimit,25.23045470006764,2275,133.0,132.6017102344842,,0,0,0,
+full_sep001,genc_200009,C,optimal,168.6513593000127,22806,142.0,142.0,,0,0,0,
+root_default,gena_4,A,optimal,65.06161450000945,6359,193.0,193.0,,0,0,0,
+root_default,genb_100001,B,gaplimit,46.433103999937885,4170,178.0,177.56183062535916,,0,0,0,
+root_default,genb_100005,B,optimal,14.239576100022532,1365,137.0,137.0,,0,0,0,
+root_default,gena_9,A,gaplimit,65.97791070002131,6995,173.0,172.53681018904732,,0,0,0,
+root_default,genb_100009,B,optimal,19.714767000055872,1199,174.0,174.0,,0,0,0,
+root_default,genb_100007,B,gaplimit,32.53148979996331,2423,155.0,154.73503668415324,,0,0,0,
+root_default,genb_100008,B,optimal,32.74029059999157,2745,155.0,155.0,,0,0,0,
+root_default,genb_100006,B,gaplimit,48.614026200026274,5236,130.0,129.56239011864375,,0,0,0,
+root_default,genb_100004,B,optimal,64.01620670000557,6989,164.0,164.0,,0,0,0,
+root_default,genb_100003,B,optimal,81.12260819994844,8766,172.0,172.0,,0,0,0,
+root_nocuts,gena_5,A,optimal,3.722604800015688,39,131.0,131.0,,1,43,0,
+root_nocuts,gena_2,A,gaplimit,21.608068999950774,1834,142.0,141.83581139453463,,1,43,0,
+full_default,genc_200008,C,optimal,893.7891433000332,91597,147.0,147.0,,0,0,0,
+root_nocuts,gena_6,A,optimal,7.679619299946353,322,148.0,148.0,,1,45,0,
+root_nocuts,gena_7,A,optimal,4.754146300023422,39,142.00000000000003,142.00000000000003,,1,43,0,
+root_nocuts,gena_3,A,optimal,27.02929530001711,2416,154.0,154.0,,1,45,0,
+root_nocuts,genb_100000,B,gaplimit,7.3580102999694645,449,108.0,107.86682615629984,,1,51,0,
+root_nocuts,gena_0,A,optimal,43.54065310000442,3896,163.0,163.0,,1,49,0,
+root_nocuts,gena_8,A,gaplimit,20.105886099976487,1805,139.0,138.0495892042072,,1,45,0,
+full_sep001,genc_200000,C,optimal,675.3745682999725,115321,152.0,152.0,,0,0,0,
+root_nocuts,genb_100002,B,optimal,30.725933199981228,2828,133.0,133.0,,1,55,0,
+root_nocuts,gena_4,A,gaplimit,62.68856939999387,6356,193.0,192.4451859116406,,1,51,0,
+root_nocuts,genb_100001,B,optimal,44.03049420006573,4264,178.0,178.0,,1,58,0,
+root_nocuts,genb_100005,B,optimal,14.49069020000752,1081,137.0,137.0,,1,60,0,
+root_nocuts,gena_1,A,gaplimit,82.99285789998248,9196,167.0,166.4763679103698,,1,45,0,
+root_nocuts,gena_9,A,optimal,60.42226220003795,6686,173.0,173.0,,1,48,0,
+root_nocuts,genb_100009,B,optimal,17.090069300029427,1125,174.0,174.0,,1,56,0,
+root_nocuts,genb_100007,B,gaplimit,25.465579199953936,1957,155.0,154.87291773999658,,1,60,0,
+root_nocuts,genb_100008,B,optimal,28.21063139999751,2188,155.0,155.0,,1,62,0,
+root_nocuts,genb_100006,B,optimal,38.08454259997234,3935,130.0,130.0,,1,50,0,
+root_rand20,gena_5,A,optimal,4.065439900034107,49,131.0,131.0,,1,43,9,
+root_nocuts,genb_100003,B,optimal,74.48616510001011,8178,172.0,172.0,,1,61,0,
+root_rand20,gena_2,A,optimal,21.076142499921843,1530,142.0,142.0,,1,43,9,
+root_nocuts,genb_100004,B,optimal,71.95677239994984,8135,164.0,164.0,,1,52,0,
+root_rand20,gena_7,A,optimal,3.9033423999790102,23,142.0,142.0,,1,43,9,
+root_rand20,gena_6,A,optimal,7.6026039000134915,383,148.0,148.0,,1,45,9,
+root_rand20,gena_0,A,gaplimit,41.11776070005726,3854,163.0,162.0795306199414,,1,49,10,
+root_rand20,genb_100000,B,gaplimit,8.275611000019126,589,108.0,107.19404470079309,,1,51,10,
+root_rand20,gena_3,A,optimal,33.00179320003372,2825,153.99999999999997,153.99999999999997,,1,45,9,
+root_rand20,gena_8,A,gaplimit,21.965263199992478,1662,139.0,138.10320090662273,,1,45,9,
+root_rand20,genb_100002,B,gaplimit,23.814522600034252,1947,133.0,132.14333581533882,,1,55,11,
+root_rand20,genb_100005,B,gaplimit,18.234712500008754,1501,137.0,136.00398083800013,,1,60,12,
+root_rand20,genb_100001,B,optimal,40.78384529997129,3336,178.0,178.0,,1,58,12,
+root_rand20,gena_4,A,optimal,66.29946090001613,6386,193.0,193.0,,1,51,10,
+root_rand20,gena_1,A,gaplimit,94.60031689994503,9936,167.0,166.42700490293686,,1,45,9,
+root_rand20,gena_9,A,optimal,65.75368429999799,6360,173.0,173.0,,1,48,10,
+root_rand20,genb_100007,B,optimal,27.574118399992585,2260,155.0,155.0,,1,60,12,
+root_rand20,genb_100006,B,optimal,39.65397159999702,3608,130.0,130.0,,1,50,10,
+root_rand20,genb_100008,B,gaplimit,28.186895999941044,2061,155.0,154.2234290147401,,1,62,12,
+root_rand20,genb_100004,B,gaplimit,61.01915419998113,6614,164.0,163.58172982878796,,1,52,10,
+root_rand20,genb_100009,B,optimal,24.970124899991788,1696,174.0,174.0,,1,56,11,
+root_nv20,gena_5,A,optimal,4.65851399989333,55,131.0,131.0,,1,43,9,
+root_nv20,gena_2,A,optimal,17.271825999952853,1170,142.0,142.0,,1,43,9,
+root_nv20,gena_6,A,gaplimit,7.295483900001273,339,148.0,147.44446932158084,,1,45,9,
+root_nv20,gena_7,A,optimal,5.260728599969298,41,142.0,142.0,,1,43,9,
+root_rand20,genb_100003,B,optimal,83.08798940002453,8801,172.0,172.0,,1,61,12,
+root_nv20,genb_100000,B,gaplimit,7.629088100045919,522,108.0,107.92853470437016,,1,51,10,
+root_nv20,gena_3,A,optimal,33.28045880002901,3273,154.0,154.0,,1,45,9,
+root_nv20,gena_0,A,optimal,46.519910000031814,4216,163.0,163.0,,1,49,10,
+root_nv20,gena_8,A,gaplimit,26.075833300012164,2130,139.0,138.0080835716951,,1,45,9,
+root_nv20,genb_100002,B,optimal,30.38576699991245,2505,133.0,133.0,,1,55,11,
+root_nv20,genb_100005,B,gaplimit,18.279820000054315,1486,137.0,136.104254697867,,1,60,12,
+full_sep001,genc_200003,C,gaplimit,809.6144234999083,135461,158.0,157.78389734580904,,0,0,0,
+root_nv20,gena_4,A,optimal,63.689510100055486,5563,193.0,193.0,,1,51,10,
+root_nv20,genb_100001,B,optimal,52.164374500047415,4342,178.0,178.0,,1,58,12,
+root_nv20,gena_9,A,gaplimit,69.25001079996582,6888,173.0,172.22642864597083,,1,48,10,
+root_nv20,genb_100007,B,optimal,26.651212400058284,1959,155.0,155.0,,1,60,12,
+root_nv20,genb_100009,B,optimal,26.624492899980396,2036,174.0,174.0,,1,56,11,
+root_nv20,genb_100006,B,optimal,37.53661319997627,3977,130.0,130.0,,1,50,10,
+root_nv20,genb_100008,B,optimal,30.728670399985276,2223,155.0,155.0,,1,62,12,
+root_nv20,gena_1,A,optimal,103.65469199989457,11659,167.0,167.0,,1,45,9,
+root_eff10,gena_5,A,optimal,4.488017300027423,41,131.0,131.0,,1,43,4,
+root_nv20,genb_100004,B,gaplimit,65.95382149994839,7948,164.0,163.1581356740142,,1,52,10,
+root_eff10,gena_7,A,optimal,3.9091776000568643,23,142.0,142.0,,1,43,4,
+root_eff10,gena_6,A,optimal,7.665038600098342,358,148.0,148.0,,1,45,4,
+root_eff10,gena_2,A,optimal,22.537782299914397,1618,142.0,142.0,,1,43,4,
+root_eff10,genb_100000,B,optimal,8.44175160001032,582,108.0,108.0,,1,51,5,
+root_eff10,gena_0,A,optimal,44.31365210004151,4151,163.0,163.0,,1,49,5,
+root_nv20,genb_100003,B,optimal,89.31926690007094,9408,172.0,172.0,,1,61,12,
+root_eff10,gena_3,A,gaplimit,37.280761100002564,3525,154.0,153.71202721360507,,1,45,4,
+full_sep001,genc_200004,C,gaplimit,843.8465994000435,144547,146.0,145.29188474199674,,0,0,0,
+root_eff10,gena_8,A,optimal,28.463609499973245,2644,139.0,139.0,,1,45,4,
+root_eff10,genb_100005,B,gaplimit,18.15554000006523,1571,137.0,136.14950980392157,,1,60,6,
+root_eff10,genb_100001,B,optimal,42.19555029994808,3637,178.0,178.0,,1,58,6,
+root_eff10,genb_100002,B,gaplimit,39.40332529996522,4041,133.0,132.01715227323794,,1,55,6,
+root_eff10,genb_100007,B,optimal,25.077784499968402,1984,155.0,155.0,,1,60,6,
+root_eff10,gena_1,A,gaplimit,81.10071739996783,8688,167.0,166.3172326694702,,1,45,4,
+root_eff10,gena_4,A,gaplimit,73.19786389998626,6738,193.0,192.80105202478745,,1,51,5,
+full_sep001,genc_200008,C,gaplimit,583.1993018999929,88549,147.0,146.4453658093325,,0,0,0,
+root_eff10,genb_100009,B,optimal,18.7275246999925,1072,174.0,174.0,,1,56,6,
+root_eff20,gena_5,A,optimal,4.986064500059001,71,131.0,131.0,,1,43,9,
+root_eff10,genb_100008,B,gaplimit,28.48945230001118,2378,155.0,154.281759102644,,1,62,6,
+root_eff10,genb_100006,B,gaplimit,45.40676979999989,5011,130.0,129.22463309149245,,1,50,5,
+root_eff10,genb_100004,B,gaplimit,58.19802560005337,6134,164.0,163.95087989997205,,1,52,5,
+root_eff20,gena_7,A,gaplimit,4.999233199981973,61,142.0,141.25548437196662,,1,43,9,
+root_eff20,gena_6,A,gaplimit,7.7650925000198185,355,148.00000000000003,147.06039139567793,,1,45,9,
+root_eff10,gena_9,A,gaplimit,80.77942059992347,8080,173.0,172.34313646061196,,1,48,5,
+root_eff20,gena_2,A,optimal,22.50650100002531,1738,142.0,142.0,,1,43,9,
+root_eff20,genb_100000,B,optimal,7.123882299987599,405,108.0,108.0,,1,51,10,
+root_eff20,gena_3,A,gaplimit,26.53584020002745,2416,154.0,153.7325124914398,,1,45,9,
+root_eff10,genb_100003,B,optimal,78.19227020000108,8279,172.0,172.0,,1,61,6,
+root_eff20,gena_0,A,optimal,44.21354919997975,4377,163.0,163.0,,1,49,10,
+root_eff20,gena_8,A,optimal,22.283368000062183,2033,139.0,139.0,,1,45,9,
+root_eff20,genb_100005,B,optimal,15.880993900005706,1120,137.0,137.0,,1,60,12,
+root_eff20,genb_100002,B,gaplimit,30.90360360010527,2652,133.0,132.935460562444,,1,55,11,
+root_eff20,gena_4,A,optimal,57.92066890001297,5451,193.0,193.0,,1,51,10,
+root_eff20,genb_100007,B,optimal,27.451857800013386,2234,155.0,155.0,,1,60,12,
+root_eff20,genb_100001,B,gaplimit,43.19270220003091,3334,178.0,177.20918232870693,,1,58,12,
+root_eff20,genb_100009,B,optimal,20.953187500010245,1330,174.0,174.0,,1,56,11,
+root_eff20,genb_100008,B,gaplimit,32.6645043999888,2792,155.0,154.0420268577161,,1,62,12,
+root_eff50,gena_5,A,optimal,5.089249899960123,45,131.0,131.0,,1,43,22,
+root_eff20,genb_100006,B,optimal,47.3629668999929,5175,130.0,130.0,,1,50,10,
+root_eff20,gena_9,A,optimal,66.42732249991968,6928,173.0,173.0,,1,48,10,
+root_eff50,gena_7,A,optimal,4.770544100087136,31,142.0,142.0,,1,43,22,
+root_eff50,gena_6,A,optimal,9.231154900044203,453,148.0,148.0,,1,45,22,
+root_eff20,gena_1,A,optimal,91.87885209999513,10151,167.0,167.0,,1,45,9,
+root_eff20,genb_100004,B,gaplimit,62.126917099929415,6713,164.0,163.48518523081472,,1,52,10,
+root_eff50,gena_2,A,gaplimit,26.37791909999214,2132,142.0,141.71300496867585,,1,43,22,
+root_eff50,genb_100000,B,optimal,6.960704300086945,429,108.0,108.0,,1,51,26,
+root_eff50,gena_3,A,optimal,33.67923080001492,3242,153.99999999999997,153.99999999999997,,1,45,22,
+root_eff50,gena_0,A,gaplimit,50.31307330005802,4458,163.0,162.56409763896104,,1,49,24,
+root_eff50,gena_8,A,gaplimit,24.021587199997157,1942,139.0,138.65081466395114,,1,45,22,
+root_eff20,genb_100003,B,optimal,86.3500579999527,9631,171.99999999999997,171.99999999999997,,1,61,12,
+root_eff50,genb_100002,B,optimal,25.60158230003435,2242,133.0,133.0,,1,55,28,
+root_eff50,genb_100005,B,optimal,16.797188500058837,1291,137.0,137.0,,1,60,30,
+root_eff50,genb_100001,B,optimal,46.66303199995309,4058,178.0,178.0,,1,58,29,
+root_eff50,genb_100007,B,gaplimit,26.5839241000358,2105,155.0,154.85096030653384,,1,60,30,
+root_eff50,gena_4,A,optimal,66.54030100000091,6341,193.0,193.0,,1,51,26,
+root_eff50,genb_100009,B,optimal,20.836714699980803,1186,174.0,174.0,,1,56,28,
+root_eff50,gena_1,A,gaplimit,80.3439879999496,8671,167.0,166.6030013642565,,1,45,22,
+root_eff50,genb_100008,B,gaplimit,30.8034913999727,2390,155.0,154.60040211108324,,1,62,31,
+root_eff50,genb_100006,B,gaplimit,38.66138300008606,4146,130.0,129.55884796455274,,1,50,25,
+full_sep001,genc_200007,C,gaplimit,805.4593666000292,133964,146.0,145.04257854662816,,0,0,0,
+root_eff100,gena_5,A,gaplimit,5.0248545000795275,47,131.0,130.35857067948996,,1,43,43,
+root_eff100,gena_7,A,optimal,5.19330209994223,49,142.0,142.0,,1,43,43,
+root_eff100,gena_6,A,optimal,9.113334199995734,425,148.0,148.0,,1,45,45,
+root_eff50,genb_100003,B,optimal,64.65961520001292,6834,172.0,172.0,,1,61,30,
+root_eff50,genb_100004,B,optimal,62.452156199957244,6933,164.0,164.0,,1,52,26,
+root_eff100,genb_100000,B,gaplimit,7.173107999959029,523,108.0,107.19281045751634,,1,51,51,
+root_eff50,gena_9,A,gaplimit,71.99073070008308,7662,173.0,172.81633691006104,,1,48,24,
+root_eff100,gena_2,A,gaplimit,24.12327370001003,1771,142.0,141.36626703379497,,1,43,43,
+root_eff100,gena_0,A,optimal,48.639622399932705,4577,163.0,163.0,,1,49,49,
+root_eff100,gena_3,A,optimal,33.737112600007094,3239,154.0,154.0,,1,45,45,
+root_eff100,gena_8,A,optimal,26.611654700012878,2069,139.0,139.0,,1,45,45,
+root_eff100,genb_100005,B,optimal,15.487018099986017,1177,137.0,137.0,,1,60,60,
+root_eff100,genb_100002,B,optimal,21.090610799961723,1755,133.0,133.0,,1,55,55,
+root_eff100,genb_100001,B,optimal,35.0547390000429,2777,178.0,178.0,,1,58,58,
+root_eff100,genb_100007,B,optimal,28.210159400012344,2197,155.0,155.0,,1,60,60,
+root_eff100,gena_4,A,optimal,60.13981560000684,5509,193.0,193.0,,1,51,51,
+root_eff100,genb_100009,B,optimal,25.620474399998784,1729,174.0,174.0,,1,56,56,
+root_eff100,genb_100008,B,optimal,30.539268500055186,2398,155.0,155.0,,1,62,62,
+full_default,gena_5,A,gaplimit,5.536348599940538,35,131.0,130.20424749649266,,0,0,0,
+root_eff100,genb_100006,B,optimal,48.44646209990606,5295,130.0,130.0,,1,50,50,
+full_default,gena_6,A,optimal,12.495729700080119,378,148.0,148.0,,0,0,0,
+full_default,gena_7,A,optimal,6.987621100037359,29,142.0,142.0,,0,0,0,
+root_eff100,gena_9,A,optimal,72.5863846000284,7747,173.0,173.0,,1,48,48,
+root_eff100,genb_100004,B,gaplimit,69.9546303000534,7306,164.0,163.23866044557718,,1,52,52,
+full_default,genb_100000,B,optimal,14.71000359999016,553,108.0,108.0,,0,0,0,
+root_eff100,gena_1,A,gaplimit,105.98467510007322,11635,167.0,166.64754057413987,,1,45,45,
+full_default,gena_2,A,optimal,54.39203710004222,1306,142.0,142.0,,0,0,0,
+root_eff100,genb_100003,B,gaplimit,89.17913369997405,9307,172.0,171.3680277068903,,1,61,61,
+full_default,gena_8,A,gaplimit,53.182891600066796,1619,139.0,138.11191961191963,,0,0,0,
+full_default,gena_3,A,gaplimit,76.68739680002909,2490,154.0,153.6775469096061,,0,0,0,
+full_default,gena_0,A,gaplimit,100.82872600003611,4006,163.0,162.41728804631583,,0,0,0,
+full_default,genb_100005,B,gaplimit,37.7453406000277,1171,137.0,136.15872898066152,,0,0,0,
+full_default,genb_100002,B,gaplimit,55.64123049995396,1824,133.0,132.0156956509714,,0,0,0,
+full_default,genb_100001,B,optimal,86.05489420006052,3023,178.0,178.0,,0,0,0,
+full_default,genb_100009,B,optimal,33.0956162000075,949,174.0,174.0,,0,0,0,
+full_default,genb_100007,B,optimal,50.797210499993525,1635,155.0,155.0,,0,0,0,
+full_sep001,gena_0,A,gaplimit,44.680855600046925,4002,163.0,162.66824369519722,,0,0,0,
+full_sep001,gena_5,A,optimal,3.670735799940303,39,131.0,131.0,,0,0,0,
+full_sep001,gena_2,A,optimal,24.256804100004956,1970,142.0,142.0,,0,0,0,
+full_sep001,gena_3,A,gaplimit,27.3800272999797,2488,153.99999999999994,153.08830573085527,,0,0,0,
+full_default,gena_1,A,optimal,159.07098460011184,8623,167.0,167.0,,0,0,0,
+full_default,gena_4,A,optimal,138.777311099926,6845,193.0,193.0,,0,0,0,
+full_sep001,gena_7,A,optimal,4.7266323999501765,39,142.00000000000003,142.00000000000003,,0,0,0,
+full_default,genb_100008,B,optimal,66.99352889996953,1916,155.0,155.0,,0,0,0,
+full_sep001,gena_6,A,optimal,7.442181300022639,322,148.0,148.0,,0,0,0,
+full_sep001,genb_100000,B,gaplimit,7.2308771999087185,512,108.0,107.48554821424517,,0,0,0,
+full_default,gena_9,A,gaplimit,132.94246609997936,6911,173.0,172.05145513073188,,0,0,0,
+full_sep001,gena_8,A,optimal,21.235428799991496,1955,139.0,139.0,,0,0,0,
+full_default,genb_100006,B,optimal,114.69927169999573,4386,130.0,130.0,,0,0,0,
+full_sep001,genb_100005,B,optimal,15.258031700039282,1224,137.0,137.0,,0,0,0,
+full_sep001,genb_100002,B,gaplimit,24.600916999974288,2010,133.0,132.1284276479832,,0,0,0,
+full_default,genb_100003,B,optimal,140.79622519994155,6924,172.0,172.0,,0,0,0,
+full_sep001,gena_1,A,optimal,91.94126039999537,10269,167.0,167.0,,0,0,0,
+full_sep001,gena_4,A,optimal,63.5961633999832,6042,193.0,193.0,,0,0,0,
+full_sep001,genb_100009,B,optimal,18.88274510006886,1168,174.0,174.0,,0,0,0,
+full_sep001,genb_100001,B,optimal,46.4526584999403,4261,178.0,178.0,,0,0,0,
+full_sep001,genb_100007,B,optimal,24.654212000081316,1928,155.0,155.0,,0,0,0,
+full_sep001,genb_100008,B,gaplimit,26.98405550001189,2061,155.0,154.39908774782094,,0,0,0,
+full_sep001,genb_100006,B,optimal,38.93129650002811,4215,130.0,130.0,,0,0,0,
+full_sep001,gena_9,A,gaplimit,61.01833810005337,6847,173.0,172.53119326621555,,0,0,0,
+full_default,genb_100004,B,optimal,158.41991509997752,7227,164.0,164.0,,0,0,0,
+full_sep001,genb_100004,B,optimal,54.87588579999283,6415,164.0,164.0,,0,0,0,
+full_sep001,genb_100003,B,optimal,64.00517910008784,6944,172.0,172.0,,0,0,0,

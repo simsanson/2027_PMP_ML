@@ -1,16 +1,21 @@
-# this folder also holds paper drafts and notes: publish only the code
+# this folder also holds paper drafts and notes: publish only code, data zip and result CSVs
 /*
 !/Python/
+!/data/
 !/README.md
 !/requirements.txt
 !/.gitignore
-# generated files
+/data/*
+!/data/instances.zip
+# generated files that are not published
 __pycache__/
 *.pyc
-results/
 checkpoints/
 labels/
 samples/
-data/
+traj/
+*_smoke*
+*.pt
+*.log
 *.lic
 rl_runs.txt

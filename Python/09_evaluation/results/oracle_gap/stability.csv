@@ -1,0 +1,9 @@
+method,metric,pairs,stability
+gurobi,time,179,0.3496532453095109
+gurobi,pd_integral,174,0.8579601953342539
+gurobi_tuned,time,177,0.4246547083939737
+gurobi_tuned,pd_integral,163,0.862459444460884
+scip,time,180,0.1610537496068098
+scip,pd_integral,180,0.6501934361978754
+scip_root1_nocuts,time,180,0.1439426457532462
+scip_root1_nocuts,pd_integral,180,0.6211277236553562

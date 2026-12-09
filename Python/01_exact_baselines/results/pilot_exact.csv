@@ -1,0 +1,77 @@
+status,obj,bound,gap,solve_sec,solver_sec,nodes,build_sec,run_id,solver,peak_gb,wall_sec,time_limit,seed,n,p,opt_known
+2,1729.0,1729.0,0.0,0.6438180999975884,0.625,1.0,0.5639540999982273,orlib_pmed15_p100,gurobi,0.19,2.0,600,0,300,100,1729.0
+Optimal,1729.0,1729.0,0.0,2.346994099993026,2.343388099994627,1,0.1285382999922149,orlib_pmed15_p100,highs,0.23,3.0,600,0,300,100,1729.0
+optimal,1729.0,1729.0,0.0,3.509965599994757,4.0,1,0.5065592000028118,orlib_pmed15_p100,scip,0.74,5.0,600,0,300,100,1729.0
+2,1989.0,1989.0,0.0,2.927743599997484,2.8559999465942383,1.0,0.8474510000087321,orlib_pmed30_p200,gurobi,0.82,5.0,600,0,600,200,1989.0
+Optimal,1989.0,1989.0,0.0,12.020685900002718,12.006683400002657,1,0.240989099998842,orlib_pmed30_p200,highs,1.04,13.1,600,0,600,200,1989.0
+optimal,1989.0,1989.0,0.0,23.994517300001462,24.0,1,1.8676295000041137,orlib_pmed30_p200,scip,2.45,27.2,600,0,600,200,1989.0
+2,5128.0,5128.0,0.0,11.3394272000005,11.176000118255615,1.0,1.775596299994504,orlib_pmed40_p90,gurobi,1.73,14.1,600,0,900,90,5128.0
+Optimal,5127.999999999996,5127.999999999996,0.0,41.984288599996944,41.94698969999445,1,0.45681010000407696,orlib_pmed40_p90,highs,2.22,43.4,600,0,900,90,5128.0
+optimal,5128.0,5128.0,0.0,73.96717699999863,74.0,1,4.494108500002767,orlib_pmed40_p90,scip,5.31,80.7,600,0,900,90,5128.0
+2,331439.0,331439.0,0.0,16.503080800001044,16.27899980545044,1.0,2.3329873000038788,tsplib_pr1002_p100,gurobi,2.12,20.2,600,0,1002,100,
+Optimal,331439.0,331439.0,0.0,53.228395099999034,53.18387860000075,1,0.5150734999915585,tsplib_pr1002_p100,highs,2.74,54.5,600,0,1002,100,
+optimal,331439.0,331439.0,0.0,190.6058073000022,190.0,1,5.791475199992419,tsplib_pr1002_p100,scip,6.54,199.6,600,0,1002,100,
+2,197730.0,197729.0,5.057401507105649e-06,83.65598630000022,83.19800019264221,3.0,4.82787159999134,tsplib_u1432_p143,gurobi,5.98,89.8,600,0,1432,143,
+Optimal,197730.0,197727.875,1.0746978202599504e-05,430.2698598999996,430.18368109999574,1,0.983156100002816,tsplib_u1432_p143,highs,8.16,431.7,600,0,1432,143,
+timelimit,2439133.0,0.0,1e+20,601.2485604999965,600.0,1,12.411915699995006,tsplib_u1432_p143,scip,12.99,619.8,600,0,1432,143,
+2,472767.0,472738.0,6.134099884298186e-05,221.5509771999932,220.80100011825562,1.0,8.495624200004386,tsplib_rl1889_p189,gurobi,10.87,232.1,600,0,1889,189,
+Time limit reached,480415.0,472733.0,0.015990341683752587,606.5462120000011,606.4046518000105,0,1.6092042999953264,tsplib_rl1889_p189,highs,13.57,609.2,600,0,1889,189,
+timelimit,1691001.0,0.0,1e+20,669.640757000001,668.0,1,22.56624020000163,tsplib_rl1889_p189,scip,21.94,703.4,600,0,1889,189,
+2,527351.0,527320.0,5.878437700886127e-05,370.6092936999921,369.3580000400543,1.0,12.933815700002015,tsplib_pr2392_p239,gurobi,15.26,386.5,600,0,2392,239,
+Time limit reached,14799008.0,0.0,1.0,610.8923293999978,610.6616595999949,0,2.4661505999974906,tsplib_pr2392_p239,highs,20.15,614.3,600,0,2392,239,
+timelimit,12285544.0,0.0,1e+20,634.217655600005,633.0,1,36.29728790000081,tsplib_pr2392_p239,scip,34.6,690.5,600,0,2392,239,
+9,3751222.0,0.0,1.0,602.4657685999991,600.5,1.0,20.48379990000103,tsplib_pcb3038_p304,gurobi,19.45,626.7,600,0,3038,304,
+Time limit reached,4917698.0,0.0,1.0,619.7478483999876,619.3861362000025,0,3.959953500001575,tsplib_pcb3038_p304,highs,32.28,625.3,600,0,3038,304,
+memlimit,,-1e+20,,70.76619169999321,71.0,0,59.16679319999821,tsplib_pcb3038_p304,scip,38.47,149.2,600,0,3038,304,
+crash,"ot_exact.py"", line 218, in main
+    return worker(a.worker, a.run, a.tl, a.seed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 160, in worker
+    out = run_gurobi(D, p, tl, seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 96, in run_gurobi
+    m.optimize()
+  File ""src/gurobipy/_model.pyx"", line 1032, in gurobipy._model.Model.optimize
+gurobipy._exception.GurobiError: Out of memory
+",tsplib_fnl4461_p10,gurobi,43.19,189.6,600,0,4461,10,
+memout,tsplib_fnl4461_p10,highs,49.46,667.3,600,0,4461,10,
+memout,tsplib_fnl4461_p10,scip,49.09,139.6,600,0,4461,10,
+crash,"ot_exact.py"", line 218, in main
+    return worker(a.worker, a.run, a.tl, a.seed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 160, in worker
+    out = run_gurobi(D, p, tl, seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 96, in run_gurobi
+    m.optimize()
+  File ""src/gurobipy/_model.pyx"", line 1032, in gurobipy._model.Model.optimize
+gurobipy._exception.GurobiError: Out of memory
+",tsplib_fnl4461_p446,gurobi,42.49,187.7,600,0,4461,446,
+memout,tsplib_fnl4461_p446,highs,48.31,630.6,600,0,4461,446,
+memout,tsplib_fnl4461_p446,scip,49.04,138.6,600,0,4461,446,
+crash,"ot_exact.py"", line 218, in main
+    return worker(a.worker, a.run, a.tl, a.seed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 160, in worker
+    out = run_gurobi(D, p, tl, seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 96, in run_gurobi
+    m.optimize()
+  File ""src/gurobipy/_model.pyx"", line 1032, in gurobipy._model.Model.optimize
+gurobipy._exception.GurobiError: Out of memory
+",worldtsp_ca4663_p10,gurobi,42.52,200.7,600,0,4663,10,
+memout,worldtsp_ca4663_p10,highs,49.45,635.1,600,0,4663,10,
+memout,worldtsp_ca4663_p10,scip,49.76,148.7,600,0,4663,10,
+crash,"ot_exact.py"", line 218, in main
+    return worker(a.worker, a.run, a.tl, a.seed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 160, in worker
+    out = run_gurobi(D, p, tl, seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\2027PMP_ML\00_Common\exact\pilot_exact.py"", line 96, in run_gurobi
+    m.optimize()
+  File ""src/gurobipy/_model.pyx"", line 1032, in gurobipy._model.Model.optimize
+gurobipy._exception.GurobiError: Out of memory
+",worldtsp_ca4663_p466,gurobi,42.43,200.7,600,0,4663,466,
+memout,worldtsp_ca4663_p466,highs,49.58,640.7,600,0,4663,466,
+memout,worldtsp_ca4663_p466,scip,48.77,149.7,600,0,4663,466,
