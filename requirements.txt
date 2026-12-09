@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+matplotlib
+psutil
+torch            # CUDA build recommended for training (https://pytorch.org)
+gurobipy>=14.0   # needs a Gurobi licence
+pyscipopt>=5.0
+highspy

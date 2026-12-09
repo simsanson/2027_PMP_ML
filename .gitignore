@@ -1,0 +1,16 @@
+# this folder also holds paper drafts and notes: publish only the code
+/*
+!/Python/
+!/README.md
+!/requirements.txt
+!/.gitignore
+# generated files
+__pycache__/
+*.pyc
+results/
+checkpoints/
+labels/
+samples/
+data/
+*.lic
+rl_runs.txt

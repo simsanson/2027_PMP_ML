@@ -1,0 +1,6 @@
+# tune_gurobi.py family=gap: config 32, SGM(3 seeds) 28.31s vs default 33.65s
+MIPFocus 2
+Cuts 1
+Heuristics 0.0
+VarBranch 2
+PreDual 0
