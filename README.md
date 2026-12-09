@@ -74,7 +74,7 @@ data/raw/WorldTSP_raw/    Waterloo National TSP instances
 data/raw/GapPM_raw/       Kochetov-Ivanenko Gap A/B/C (Sobolev Institute, Discrete Location Problems library)
 data/converted/           the 212 benchmark instances in the common .pmp.gz format, index.csv, index_runs.csv
 data/gap_train/           1,050 generated Gap instances (training/validation of the B&C modules)
-data/gap_rl/              3,900 generated Gap instances (Gap-adapted GAT-RL, Section 5)
+data/gap_rl/              3,000 further generated Gap instances (Gap-adapted GAT-RL, Section 5)
 ```
 
 The benchmark instances are public; please also cite their original sources. The generated instances can be
